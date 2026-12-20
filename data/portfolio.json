@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "name": "Nandana Majid",
+    "brandShort": "NM.",
+    "email": "nandana.majid@example.com",
+    "cvUrl": "assets/CV-Nandana-Majid.pdf",
+    "avatar": "Main1.2.jpeg",
+    "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/NandanaMajid"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com/in/nandanamajid"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/xaviernomercyy"
+      }
+    ],
+    "about": {
+      "bio": {
+        "id": "Saya adalah mahasiswa Teknik Informatika di Universitas Dian Nuswantoro yang memiliki ketertarikan mendalam pada rekayasa perangkat lunak dan pengembangan web. Saya terbiasa menulis kode yang terstruktur, mengutamakan aksesibilitas, serta merancang antarmuka minimalis yang nyaman digunakan di berbagai ukuran layar.",
+        "en": "I am an Informatics Engineering student at Dian Nuswantoro University with a strong focus on software engineering and web development. I value clean, maintainable code, web accessibility, and minimalist interfaces that work seamlessly across all devices."
+      },
+      "education": {
+        "id": "S1 Teknik Informatika — Universitas Dian Nuswantoro",
+        "en": "B.Sc. in Informatics Engineering — Dian Nuswantoro University"
+      },
+      "location": {
+        "id": "Semarang, Indonesia",
+        "en": "Semarang, Indonesia"
+      }
+    }
+  },
+  "skills": {
+    "frontend": [
+      "HTML5",
+      "CSS3 / Tailwind CSS",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React / Next.js",
+      "Responsive UI"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "PHP / Laravel",
+      "REST API",
+      "Authentication (JWT)"
+    ],
+    "tools": [
+      "PostgreSQL",
+      "MySQL",
+      "Git & GitHub",
+      "Docker",
+      "Figma",
+      "Vercel / Netlify"
+    ]
+  },
+  "projects": [
+    {
+      "id": "company-profile-cms",
+      "title": {
+        "id": "Portal Profil Perusahaan & Layanan",
+        "en": "Company Profile & Service Portal"
+      },
+      "description": {
+        "id": "Aplikasi web responsif untuk menampilkan profil bisnis, katalog layanan, dan formulir pemesanan dengan performa tinggi.",
+        "en": "Responsive web application showcasing business profile, service catalog, and inquiry workflow with high Lighthouse scores."
+      },
+      "tech": ["HTML5", "CSS3", "JavaScript", "Formspree"],
+      "image": "image.png",
+      "liveUrl": "https://nandanamajid.com",
+      "githubUrl": "https://github.com/NandanaMajid"
+    },
+    {
+      "id": "task-tracker-app",
+      "title": {
+        "id": "Aplikasi Manajemen Tugas Tim",
+        "en": "Team Task & Sprint Tracker"
+      },
+      "description": {
+        "id": "Papan Kanban interaktif untuk melacak progres tugas harian, prioritas, dan tenggat waktu tim secara real-time.",
+        "en": "Interactive Kanban board for tracking daily tasks, sprint priorities, and team deadlines with clean state management."
+      },
+      "tech": ["React", "TypeScript", "Tailwind CSS", "REST API"],
+      "image": "image.png",
+      "liveUrl": "https://github.com/NandanaMajid",
+      "githubUrl": "https://github.com/NandanaMajid"
+    },
+    {
+      "id": "inventory-api",
+      "title": {
+        "id": "Sistem Inventaris & REST API",
+        "en": "Inventory Management & REST API"
+      },
+      "description": {
+        "id": "Layanan backend untuk pencatatan stok barang, manajemen pemasok, dan laporan transaksi berbasis relasi database.",
+        "en": "Backend service for stock tracking, supplier management, and transactional reporting backed by relational queries."
+      },
+      "tech": ["Node.js", "Express", "PostgreSQL", "JWT"],
+      "image": "image.png",
+      "liveUrl": "https://github.com/NandanaMajid",
+      "githubUrl": "https://github.com/NandanaMajid"
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2023 — Sekarang",
+      "periodEn": "2023 — Present",
+      "type": {
+        "id": "Pendidikan",
+        "en": "Education"
+      },
+      "role": {
+        "id": "Mahasiswa S1 Teknik Informatika",
+        "en": "Informatics Engineering Undergraduate"
+      },
+      "organization": {
+        "id": "Universitas Dian Nuswantoro",
+        "en": "Dian Nuswantoro University"
+      },
+      "description": {
+        "id": "Mempelajari algoritma, struktur data, rekayasa perangkat lunak, basis data, dan pengembangan aplikasi web modern.",
+        "en": "Studying algorithms, data structures, software engineering, database systems, and modern web application development."
+      }
+    },
+    {
+      "period": "2025",
+      "periodEn": "2025",
+      "type": {
+        "id": "Pengalaman Proyek",
+        "en": "Project Experience"
+      },
+      "role": {
+        "id": "Freelance Web Developer",
+        "en": "Freelance Web Developer"
+      },
+      "organization": {
+        "id": "Proyek Klien UMKM & Personal",
+        "en": "SME & Personal Client Projects"
+      },
+      "description": {
+        "id": "Merancang dan membangun website profil bisnis serta landing page responsif dengan fokus pada kecepatan akses dan SEO dasar.",
+        "en": "Designed and built responsive business profile websites and landing pages focused on fast load times and clean UI."
+      }
+    },
+    {
+      "period": "2024",
+      "periodEn": "2024",
+      "type": {
+        "id": "Organisasi",
+        "en": "Organization"
+      },
+      "role": {
+        "id": "Anggota Divisi Pengembangan Web",
+        "en": "Web Development Division Member"
+      },
+      "organization": {
+        "id": "Komunitas Mahasiswa IT Kampus",
+        "en": "Campus IT Student Community"
+      },
+      "description": {
+        "id": "Berkolaborasi dalam sesi belajar bersama, code review, dan pembuatan proyek open-source internal mahasiswa.",
+        "en": "Collaborated in peer study sessions, code reviews, and internal student open-source web projects."
+      }
+    }
+  ]
+}

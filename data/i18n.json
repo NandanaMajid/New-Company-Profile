@@ -1,0 +1,164 @@
+{
+  "id": {
+    "meta": {
+      "title": "Nandana Majid — Software Engineer",
+      "description": "Portofolio dan CV personal Nandana Majid, Software Engineer dan mahasiswa Teknik Informatika."
+    },
+    "nav": {
+      "about": "Tentang",
+      "skills": "Keahlian",
+      "projects": "Proyek",
+      "experience": "Pengalaman",
+      "contact": "Kontak",
+      "skipToContent": "Lewati ke konten utama"
+    },
+    "controls": {
+      "themeToLight": "Ubah ke tema terang",
+      "themeToDark": "Ubah ke tema gelap",
+      "langToggleLabel": "Ubah bahasa ke Inggris",
+      "menuOpen": "Buka menu navigasi",
+      "menuClose": "Tutup menu navigasi"
+    },
+    "hero": {
+      "badge": "Terbuka untuk peluang & kolaborasi",
+      "role": "Software Engineer",
+      "summary": "Mahasiswa Teknik Informatika yang berfokus pada pengembangan aplikasi web modern yang cepat, bersih, dan mudah digunakan.",
+      "ctaProjects": "Lihat Proyek",
+      "ctaDownloadCv": "Unduh CV"
+    },
+    "about": {
+      "eyebrow": "Tentang Saya",
+      "title": "Membangun perangkat lunak yang rapi, terukur, dan berdampak.",
+      "educationLabel": "Pendidikan",
+      "locationLabel": "Lokasi"
+    },
+    "skills": {
+      "eyebrow": "Keahlian Teknis",
+      "title": "Teknologi yang saya gunakan",
+      "categories": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "tools": "Tools & Database"
+      }
+    },
+    "projects": {
+      "eyebrow": "Portofolio",
+      "title": "Proyek Pilihan",
+      "subtitle": "Kumpulan proyek pengembangan web dan perangkat lunak yang pernah saya kerjakan.",
+      "liveDemo": "Demo Langsung",
+      "sourceCode": "Kode Sumber"
+    },
+    "experience": {
+      "eyebrow": "Linimasa",
+      "title": "Pengalaman & Pendidikan"
+    },
+    "contact": {
+      "eyebrow": "Kontak",
+      "title": "Mari terhubung",
+      "subtitle": "Tertarik berdiskusi tentang proyek, magang, atau peluang kerja? Kirimkan pesan melalui formulir di bawah ini.",
+      "nameLabel": "Nama Lengkap",
+      "namePlaceholder": "Contoh: Budi Santoso",
+      "emailLabel": "Alamat Email",
+      "emailPlaceholder": "nama@email.com",
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Tuliskan pesan atau detail kebutuhan Anda...",
+      "submitBtn": "Kirim Pesan",
+      "sendingBtn": "Mengirim...",
+      "errors": {
+        "nameRequired": "Nama lengkap wajib diisi.",
+        "emailRequired": "Alamat email wajib diisi.",
+        "emailInvalid": "Format email tidak valid.",
+        "messageRequired": "Pesan wajib diisi (minimal 10 karakter)."
+      },
+      "status": {
+        "success": "Pesan berhasil dikirim! Terima kasih telah menghubungi saya.",
+        "demoSuccess": "Validasi berhasil (mode demo statis). Untuk pengiriman nyata, konfigurasikan endpoint Formspree di js/contact.js.",
+        "error": "Terjadi kendala saat mengirim pesan. Silakan coba lagi nanti atau hubungi via email."
+      }
+    },
+    "footer": {
+      "rights": "Seluruh hak cipta dilindungi."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Nandana Majid — Software Engineer",
+      "description": "Personal portfolio and CV of Nandana Majid, Software Engineer and Informatics Engineering student."
+    },
+    "nav": {
+      "about": "About",
+      "skills": "Skills",
+      "projects": "Projects",
+      "experience": "Experience",
+      "contact": "Contact",
+      "skipToContent": "Skip to main content"
+    },
+    "controls": {
+      "themeToLight": "Switch to light theme",
+      "themeToDark": "Switch to dark theme",
+      "langToggleLabel": "Switch language to Indonesian",
+      "menuOpen": "Open navigation menu",
+      "menuClose": "Close navigation menu"
+    },
+    "hero": {
+      "badge": "Open to opportunities & collaboration",
+      "role": "Software Engineer",
+      "summary": "Informatics Engineering student focused on building fast, clean, and user-centered modern web applications.",
+      "ctaProjects": "View Projects",
+      "ctaDownloadCv": "Download CV"
+    },
+    "about": {
+      "eyebrow": "About Me",
+      "title": "Building clean, scalable, and purposeful software.",
+      "educationLabel": "Education",
+      "locationLabel": "Location"
+    },
+    "skills": {
+      "eyebrow": "Technical Skills",
+      "title": "Technologies I work with",
+      "categories": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "tools": "Tools & Database"
+      }
+    },
+    "projects": {
+      "eyebrow": "Portfolio",
+      "title": "Featured Projects",
+      "subtitle": "A selection of web development and software engineering projects I have built.",
+      "liveDemo": "Live Demo",
+      "sourceCode": "GitHub"
+    },
+    "experience": {
+      "eyebrow": "Timeline",
+      "title": "Experience & Education"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Get in touch",
+      "subtitle": "Interested in discussing a project, internship, or job opportunity? Send a message using the form below.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Alex Johnson",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Write your message or project details...",
+      "submitBtn": "Send Message",
+      "sendingBtn": "Sending...",
+      "errors": {
+        "nameRequired": "Full name is required.",
+        "emailRequired": "Email address is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageRequired": "Message is required (at least 10 characters)."
+      },
+      "status": {
+        "success": "Message sent successfully! Thank you for reaching out.",
+        "demoSuccess": "Validation passed (static demo mode). Configure your Formspree endpoint in js/contact.js for live delivery.",
+        "error": "Failed to send message. Please try again later or reach out directly via email."
+      }
+    },
+    "footer": {
+      "rights": "All rights reserved."
+    }
+  }
+}

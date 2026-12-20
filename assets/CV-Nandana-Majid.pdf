@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2075 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 54 760 Tm
+(NANDANA MAJID) Tj
+/F1 11 Tf
+1 0 0 1 54 740 Tm
+(Software Engineer | Informatics Engineering Student) Tj
+/F1 9 Tf
+1 0 0 1 54 724 Tm
+(Semarang, Indonesia  |  github.com/NandanaMajid  |  nandanamajid.com) Tj
+/F1 10 Tf
+1 0 0 1 54 712 Tm
+(__________________________________________________________________________) Tj
+/F2 12 Tf
+1 0 0 1 54 690 Tm
+(PROFILE) Tj
+/F1 10 Tf
+1 0 0 1 54 674 Tm
+(Informatics Engineering student at Dian Nuswantoro University focused on building) Tj
+/F1 10 Tf
+1 0 0 1 54 660 Tm
+(fast, clean, accessible, and maintainable web applications.) Tj
+/F2 12 Tf
+1 0 0 1 54 632 Tm
+(EDUCATION) Tj
+/F2 10 Tf
+1 0 0 1 54 616 Tm
+(Dian Nuswantoro University - B.Sc. in Informatics Engineering \(2023 - Present\)) Tj
+/F1 10 Tf
+1 0 0 1 54 602 Tm
+(Coursework: Algorithms, Data Structures, Software Engineering, Databases, Web Dev.) Tj
+/F2 12 Tf
+1 0 0 1 54 574 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 558 Tm
+(Frontend : HTML5, CSS3, Tailwind CSS, JavaScript \(ES6+\), TypeScript, React, Next.js) Tj
+/F1 10 Tf
+1 0 0 1 54 544 Tm
+(Backend  : Node.js, Express.js, PHP, Laravel, REST API, JWT Authentication) Tj
+/F1 10 Tf
+1 0 0 1 54 530 Tm
+(Tools/DB : PostgreSQL, MySQL, Git & GitHub, Docker, Figma, Vercel, Netlify) Tj
+/F2 12 Tf
+1 0 0 1 54 502 Tm
+(EXPERIENCE & PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 54 486 Tm
+(Freelance Web Developer \(2025\)) Tj
+/F1 10 Tf
+1 0 0 1 54 472 Tm
+(- Built responsive business profile websites and landing pages with high Lighthouse scores.) Tj
+/F2 10 Tf
+1 0 0 1 54 452 Tm
+(Campus IT Student Community - Web Division Member \(2024\)) Tj
+/F1 10 Tf
+1 0 0 1 54 438 Tm
+(- Collaborated on peer code reviews and internal student open-source web projects.) Tj
+/F2 10 Tf
+1 0 0 1 54 416 Tm
+(Featured Projects:) Tj
+/F1 10 Tf
+1 0 0 1 54 402 Tm
+(1. Company Profile & Service Portal \(HTML5, CSS3, JS, Formspree\)) Tj
+/F1 10 Tf
+1 0 0 1 54 388 Tm
+(2. Team Task & Sprint Tracker \(React, TypeScript, Tailwind CSS, REST API\)) Tj
+/F1 10 Tf
+1 0 0 1 54 374 Tm
+(3. Inventory Management & REST API \(Node.js, Express, PostgreSQL, JWT\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002377 00000 n 
+0000002447 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2522
+%%EOF
